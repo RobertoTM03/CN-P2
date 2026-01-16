@@ -1,0 +1,10 @@
+[project]
+name = "cn-p2-meteoritos"
+version = "0.1.0"
+description = "DataLake de Meteoritos con AWS Kinesis, Firehose, S3 y Glue"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.35.0",
+    "loguru>=0.7.2",
+]
